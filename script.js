@@ -109,8 +109,11 @@ if (enrolForm) {
 // ─── Active nav link on scroll ────────────────
 const sections  = document.querySelectorAll('section[id]');
 const navLinks  = document.querySelectorAll('.nav-links a');
+const hasLocalHashNav = Array.from(navLinks).some((link) => link.getAttribute('href')?.startsWith('#'));
 
 function updateActiveNav() {
+  if (!hasLocalHashNav) return;
+
   let currentId = '';
 
   sections.forEach((section) => {
@@ -128,7 +131,9 @@ function updateActiveNav() {
   });
 }
 
-window.addEventListener('scroll', updateActiveNav, { passive: true });
+if (hasLocalHashNav) {
+  window.addEventListener('scroll', updateActiveNav, { passive: true });
+}
 
 
 // ─── Gallery: Lazy loading via IntersectionObserver ───────────────────

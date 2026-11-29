@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity Centre & Camps (Ages 3+ Yrs) | Roots International</title>
+    <meta name="description" content="Roots International Activity Centre & Camps in Mira Road East — Dance, Music, Yoga, Zumba, Chess, Drawing, Gymnastics, and Summer & Festive Break Camps for ages 3+.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../style.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body class="program-page">
+
+    <!-- Mobile Nav -->
+    <nav class="mobile-nav" id="mobileNav" role="dialog" aria-label="Mobile navigation">
+        <div class="mobile-nav-header">
+            <img src="../public/assets/logo.png" alt="Roots International" class="mobile-nav-logo">
+            <button class="mobile-close-btn" onclick="closeMobileNav()" aria-label="Close navigation">
+                <i class="ph-bold ph-x"></i>
+            </button>
+        </div>
+        <div class="mobile-nav-links">
+            <a href="/#home" onclick="closeMobileNav()"><span>🏠</span> Home</a>
+            <a href="/#about" onclick="closeMobileNav()"><span>🌱</span> About Us</a>
+            <a href="/#services" onclick="closeMobileNav()"><span>✨</span> Why Choose Us</a>
+            <a href="/#programs" onclick="closeMobileNav()"><span>🎨</span> Programs</a>
+            <a href="/#staff" onclick="closeMobileNav()"><span>👩‍🏫</span> Our Team</a>
+            <a href="/#testimonials" onclick="closeMobileNav()"><span>💬</span> Stories</a>
+        </div>
+        <a href="/#enrol" class="btn btn-primary mobile-cta" onclick="closeMobileNav()">
+            <span>✨</span> Come Say Hello!
+        </a>
+    </nav>
+
+    <!-- Header -->
+    <header class="site-header" id="header">
+        <div class="container nav-inner">
+            <a href="/" class="logo" aria-label="Roots International — home">
+                <img src="../public/assets/logo.png" alt="Roots International Preschool">
+            </a>
+
+            <nav class="nav-links" aria-label="Primary navigation">
+                <a href="/#home">Home</a>
+                <a href="/#services">Why Us</a>
+                <a href="/#about">About Us</a>
+                <a href="/#programs" class="active">Programs</a>
+                <a href="/#staff">Our Team</a>
+                <a href="/#testimonials">Stories</a>
+            </nav>
+
+            <div class="nav-cta">
+                <a href="/#enrol" class="btn btn-primary">
+                    <span class="btn-sparkle">✨</span> Book a Visit
+                </a>
+            </div>
+
+            <button class="burger" id="burger" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileNav">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Program Hero -->
+    <section class="program-hero theme-coral">
+        <div class="container">
+            <nav class="program-breadcrumb" aria-label="Breadcrumb">
+                <a href="/">Home</a>
+                <span aria-hidden="true">›</span>
+                <a href="/#programs">Programs</a>
+                <span aria-hidden="true">›</span>
+                <span>Activity Centre &amp; Camps</span>
+            </nav>
+
+            <div class="program-hero-grid">
+                <div class="program-hero-copy reveal">
+                    <span class="section-eyebrow">
+                        <span class="eyebrow-pill"><span>🎨</span> Activity Centre &amp; Camps · Ages 3 yrs onwards</span>
+                    </span>
+                    <h1>
+                        Every Passion <br>
+                        <span class="hl-coral">Nurtured With Joy.</span>
+                    </h1>
+                    <p class="program-hero-desc">
+                        Enrichment beyond the classroom! From high-energy Dance, Zumba, and Gymnastics to mindful Yoga, Chess, Drawing, Music, and vibrant Summer &amp; Festive Camps — every child discovers what makes their eyes light up.
+                    </p>
+
+                    <div class="program-facts-grid">
+                        <div class="program-fact-card">
+                            <span class="program-fact-icon" aria-hidden="true">🎨</span>
+                            <span class="program-fact-value">3+ yrs</span>
+                            <span class="program-fact-label">Age Group</span>
+                        </div>
+                        <div class="program-fact-card">
+                            <span class="program-fact-icon" aria-hidden="true">⏰</span>
+                            <span class="program-fact-value">4:00 – 7:30 PM</span>
+                            <span class="program-fact-label">Evening Batches</span>
+                        </div>
+                        <div class="program-fact-card">
+                            <span class="program-fact-icon" aria-hidden="true">⛺</span>
+                            <span class="program-fact-value">Weekends &amp; Camps</span>
+                            <span class="program-fact-label">Special Sessions</span>
+                        </div>
+                    </div>
+
+                    <div class="program-hero-actions">
+                        <a href="/#enrol" class="btn btn-primary btn-bounce">
+                            <span>✨</span> Register for a Trial
+                        </a>
+                        <a href="tel:+919529674325" class="btn btn-outline">
+                            <i class="ph-bold ph-phone"></i> Call Us Now
+                        </a>
+                    </div>
+                </div>
+
+                <div class="program-hero-visual reveal">
+                    <div class="program-hero-photo-frame">
+                        <img src="../public/gallery/IMG-20261029-WA0017.jpg" alt="Children performing at Roots International Activity Centre">
+                        <div class="program-hero-badge">
+                            <span class="program-hero-badge-icon" aria-hidden="true">🎨</span>
+                            <div>
+                                <strong>Activity Centre &amp; Camps</strong>
+                                <span>Mira Road East, Mumbai</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Program Overview & Methodology -->
+    <section class="program-overview-section">
+        <div class="container program-overview-grid">
+            <div class="reveal">
+                <span class="section-eyebrow">
+                    <span class="eyebrow-pill"><span>🌟</span> Program Overview</span>
+                </span>
+                <h2 class="section-title">
+                    Skill-Building That <span class="hl-teal">Feels Like Pure Fun</span>
+                </h2>
+                <p class="section-desc" style="margin-bottom: 1.2rem;">
+                    Our Activity Centre welcomes both Roots students and neighbourhood children ages 3 and up. Led by passionate specialist coaches, each studio batch is intentionally small so beginners feel encouraged and budding talents flourish.
+                </p>
+                <p class="section-desc">
+                    During school vacations, our themed Summer Camps and Festive Break workshops turn holidays into unforgettable weeks of crafts, games, cooking-without-fire, and stage performances.
+                </p>
+            </div>
+
+            <div class="program-methodology-card reveal">
+                <h3>How Our Sessions Work</h3>
+                <div class="program-methodology-list">
+                    <div class="methodology-item">
+                        <div class="methodology-icon"><i class="ph-duotone ph-medal"></i></div>
+                        <div>
+                            <h4>Specialist Coaches</h4>
+                            <p>Trained instructors in dance, chess, yoga, fine arts, and gymnastics who love teaching kids.</p>
+                        </div>
+                    </div>
+                    <div class="methodology-item">
+                        <div class="methodology-icon"><i class="ph-duotone ph-users-four"></i></div>
+                        <div>
+                            <h4>Age-Grouped Batches</h4>
+                            <p>Separate beginner (3–5 yrs) and junior (6+ yrs) groups for comfortable, confidence-building progress.</p>
+                        </div>
+                    </div>
+                    <div class="methodology-item">
+                        <div class="methodology-icon"><i class="ph-duotone ph-confetti"></i></div>
+                        <div>
+                            <h4>Seasonal Camps &amp; Showcases</h4>
+                            <p>Summer, Diwali, and Winter camps culminating in joyful parent showcase evenings.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities & Clubs Grid -->
+    <section class="program-objectives-section">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-eyebrow">
+                    <span class="eyebrow-pill"><span>🎭</span> Enrichment Clubs</span>
+                </span>
+                <h2 class="section-title">
+                    Explore Our <span class="hl-coral">Activities &amp; Camps</span>
+                </h2>
+                <p class="section-desc">
+                    Pick one passion or combine multiple afternoon clubs for balanced physical, creative, and mental growth.
+                </p>
+            </div>
+
+            <div class="program-objectives-grid reveal-stagger">
+                <article class="objective-card reveal">
+                    <div class="objective-icon bg-coral"><i class="ph-duotone ph-music-notes-simple"></i></div>
+                    <h3>Dance, Music &amp; Zumba</h3>
+                    <p>Rhythm, coordination, expressive choreography, and upbeat kids' Zumba that build stamina and stage joy.</p>
+                </article>
+                <article class="objective-card reveal">
+                    <div class="objective-icon bg-sage"><i class="ph-duotone ph-flower-lotus"></i></div>
+                    <h3>Kids' Yoga &amp; Mindfulness</h3>
+                    <p>Playful animal poses, breathing games, and balance stretches that nurture calm focus and posture.</p>
+                </article>
+                <article class="objective-card reveal">
+                    <div class="objective-icon bg-blue"><i class="ph-duotone ph-crown"></i></div>
+                    <h3>Chess &amp; Strategy Games</h3>
+                    <p>Interactive board-mastery sessions that sharpen concentration, foresight, and patient problem-solving.</p>
+                </article>
+                <article class="objective-card reveal">
+                    <div class="objective-icon bg-yellow"><i class="ph-duotone ph-paint-brush-broad"></i></div>
+                    <h3>Drawing, Painting &amp; Craft</h3>
+                    <p>Sketching, color theory, clay modelling, and mixed-media art that turn imagination into frame-worthy pieces.</p>
+                </article>
+                <article class="objective-card reveal">
+                    <div class="objective-icon bg-coral"><i class="ph-duotone ph-person-simple-run"></i></div>
+                    <h3>Gymnastics &amp; Movement</h3>
+                    <p>Safe tumbling mats, agility ladders, and flexibility drills that build strength, balance, and courage.</p>
+                </article>
+                <article class="objective-card reveal">
+                    <div class="objective-icon bg-yellow"><i class="ph-duotone ph-sun-horizon"></i></div>
+                    <h3>Summer &amp; Festive Camps</h3>
+                    <p>Screen-free holiday adventures packed with treasure hunts, science magic, baking fun, and cultural themes.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Weekly Rhythm / Camp Experience -->
+    <section class="program-timeline-section">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-eyebrow">
+                    <span class="eyebrow-pill"><span>⚡</span> After-School Energy</span>
+                </span>
+                <h2 class="section-title">
+                    What an Evening at the <span class="hl-coral">Activity Centre</span> Looks Like
+                </h2>
+                <p class="section-desc">
+                    Energetic, structured, and joyful sessions after school hours and on weekends.
+                </p>
+            </div>
+
+            <div class="timeline-list">
+                <div class="timeline-row reveal">
+                    <div class="timeline-orb" aria-hidden="true">🤸</div>
+                    <div class="timeline-card">
+                        <span class="timeline-time-badge"><i class="ph-bold ph-clock"></i> 4:00 – 4:45 PM</span>
+                        <h3>Gymnastics, Yoga &amp; Kids' Zumba</h3>
+                        <p>High-energy warmups, stretching, and joyful movement to shake off school-day fatigue.</p>
+                        <span class="timeline-tag">💪 Body &amp; Balance</span>
+                    </div>
+                </div>
+
+                <div class="timeline-row is-flipped reveal">
+                    <div class="timeline-orb" aria-hidden="true">🎨</div>
+                    <div class="timeline-card">
+                        <span class="timeline-time-badge"><i class="ph-bold ph-clock"></i> 4:45 – 5:45 PM</span>
+                        <h3>Drawing Studio &amp; Chess Club</h3>
+                        <p>Focused creative expression with brushes and pastels, or strategic thinking at the chessboard.</p>
+                        <span class="timeline-tag">🧠 Mind &amp; Art</span>
+                    </div>
+                </div>
+
+                <div class="timeline-row reveal">
+                    <div class="timeline-orb" aria-hidden="true">💃</div>
+                    <div class="timeline-card">
+                        <span class="timeline-time-badge"><i class="ph-bold ph-clock"></i> 5:45 – 6:45 PM</span>
+                        <h3>Dance &amp; Music Ensemble</h3>
+                        <p>Upbeat choreography, vocal warmups, and rhythm instruments that build confidence and teamwork.</p>
+                        <span class="timeline-tag">🎵 Rhythm &amp; Stage</span>
+                    </div>
+                </div>
+
+                <div class="timeline-row is-flipped reveal">
+                    <div class="timeline-orb" aria-hidden="true">⛺</div>
+                    <div class="timeline-card">
+                        <span class="timeline-time-badge"><i class="ph-bold ph-clock"></i> Weekends &amp; Vacations</span>
+                        <h3>Weekend Workshops &amp; Seasonal Camps</h3>
+                        <p>Special Saturday masterclasses plus multi-week Summer, Diwali, and Christmas Camps.</p>
+                        <span class="timeline-tag">🌟 Holiday Magic</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Highlights -->
+    <section class="program-highlights-section">
+        <div class="container">
+            <div class="text-center reveal">
+                <span class="section-eyebrow">
+                    <span class="eyebrow-pill"><span>🌟</span> Program Highlights</span>
+                </span>
+                <h2 class="section-title">
+                    Why Families Choose Our <span class="hl-teal">Activity Centre</span>
+                </h2>
+            </div>
+
+            <div class="highlights-two-col">
+                <div class="highlights-checklist reveal">
+                    <div class="highlight-pill-item">
+                        <i class="ph-fill ph-check-circle"></i>
+                        <div>
+                            <strong>Open to All Children Ages 3+</strong>
+                            <span>Your child doesn't have to be enrolled in our morning preschool to join evening clubs or camps.</span>
+                        </div>
+                    </div>
+                    <div class="highlight-pill-item">
+                        <i class="ph-fill ph-check-circle"></i>
+                        <div>
+                            <strong>All-Under-One-Roof Convenience</strong>
+                            <span>No running across town — combine Dance, Chess, Drawing, or Gymnastics at one safe campus.</span>
+                        </div>
+                    </div>
+                    <div class="highlight-pill-item">
+                        <i class="ph-fill ph-check-circle"></i>
+                        <div>
+                            <strong>Trial Class Before Enrolling</strong>
+                            <span>Let your child try a session first to discover which activity sparks their excitement.</span>
+                        </div>
+                    </div>
+                    <div class="highlight-pill-item">
+                        <i class="ph-fill ph-check-circle"></i>
+                        <div>
+                            <strong>100% Screen-Free Engagement</strong>
+                            <span>Real movement, real paint, real friends, and real confidence off screens.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="highlights-photo-card reveal">
+                    <img src="../public/gallery/IMG-20261029-WA0026.jpg" alt="Children enjoying Sports Day and active games at Roots International">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Explore Other Programs -->
+    <section class="program-switcher-section">
+        <div class="container">
+            <div class="text-center">
+                <h3>Explore Other Programs at Roots International</h3>
+            </div>
+            <div class="switcher-grid">
+                <a href="/preschool/playgroup" class="switcher-link">
+                    <span>🌱</span>
+                    <strong>Playgroup</strong>
+                    <small>Ages 2 – 3 yrs</small>
+                </a>
+                <a href="/preschool/nursery" class="switcher-link">
+                    <span>🌷</span>
+                    <strong>Nursery</strong>
+                    <small>Ages 3 – 4 yrs</small>
+                </a>
+                <a href="/preschool/lowerkg" class="switcher-link">
+                    <span>📚</span>
+                    <strong>Lower KG</strong>
+                    <small>Ages 4 – 5 yrs</small>
+                </a>
+                <a href="/preschool/upperkg" class="switcher-link">
+                    <span>⭐</span>
+                    <strong>Upper KG</strong>
+                    <small>Ages 5 – 6 yrs</small>
+                </a>
+                <a href="/daycare" class="switcher-link">
+                    <span>🌙</span>
+                    <strong>Day Care</strong>
+                    <small>Extended Care</small>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="program-cta-section">
+        <div class="container">
+            <div class="program-cta-banner reveal">
+                <div>
+                    <h2>Register for an Activity or Upcoming Camp</h2>
+                    <p>Call or visit our Mira Road East campus to check batch timings, book a trial session, or reserve a spot in our next holiday camp.</p>
+                    <div class="program-cta-buttons">
+                        <a href="/#enrol" class="btn btn-yellow">
+                            <span>✨</span> Book a Trial / Visit
+                        </a>
+                        <a href="tel:+919529674325" class="btn btn-ghost-light">
+                            <i class="ph-bold ph-phone"></i> +91 9529674325
+                        </a>
+                    </div>
+                </div>
+                <div class="program-cta-info">
+                    <div class="program-cta-info-item">
+                        <i class="ph-bold ph-map-pin"></i>
+                        <span>Shop 1, 2 &amp; 3, Shanti Gardens Rd, Srishti Complex, Mira Road East, MH 401107</span>
+                    </div>
+                    <div class="program-cta-info-item">
+                        <i class="ph-bold ph-clock"></i>
+                        <span>Evening Batches: 4:00 – 7:30 PM · Weekend &amp; Holiday Camps</span>
+                    </div>
+                    <div class="program-cta-info-item">
+                        <i class="ph-bold ph-envelope"></i>
+                        <span>info@rootsinternational.edu</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-wave-top" aria-hidden="true">
+            <svg viewBox="0 0 1440 48" fill="none" preserveAspectRatio="none">
+                <path d="M0,24 C180,48 360,0 540,24 C720,48 900,0 1080,24 C1260,48 1350,12 1440,24 L1440,48 L0,48 Z" fill="#004b47"/>
+            </svg>
+        </div>
+
+        <div class="container footer-content-wrap">
+            <div class="footer-grid">
+                <div class="footer-brand footer-col">
+                    <div class="footer-logo-wrap">
+                        <img src="../public/assets/logo.png" alt="Roots International Preschool" height="56">
+                    </div>
+                    <p>Nurturing curious little minds with patient love, joyful play, and nature-inspired Montessori adventures that last a lifetime.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <div class="footer-links">
+                        <a href="/#home">Home</a>
+                        <a href="/#about">About Our Sanctuary</a>
+                        <a href="/#services">Why Choose Roots</a>
+                        <a href="/#programs">Playful Programs</a>
+                        <a href="/#staff">Loving Educators</a>
+                        <a href="/#enrol">Book a Visit</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Our Programs</h4>
+                    <div class="footer-links">
+                        <a href="/preschool/playgroup">Playgroup (2–3 Yrs)</a>
+                        <a href="/preschool/nursery">Nursery (3–4 Yrs)</a>
+                        <a href="/preschool/lowerkg">Lower KG (4–5 Yrs)</a>
+                        <a href="/preschool/upperkg">Upper KG (5–6 Yrs)</a>
+                        <a href="/daycare">Day Care</a>
+                        <a href="/activity-center">Activity Centre &amp; Camps</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Get in Touch</h4>
+                    <div class="footer-contact-item">
+                        <i class="ph-bold ph-map-pin" aria-hidden="true"></i>
+                        <span>Shop 1, 2 &amp; 3, Shanti Gardens Rd,<br>Srishti Complex, Mira Road East,<br>Mira Bhayandar, MH 401107</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="ph-bold ph-phone" aria-hidden="true"></i>
+                        <span><a href="tel:+919529674325" style="color:inherit">+91 9529674325</a></span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="ph-bold ph-envelope" aria-hidden="true"></i>
+                        <span><a href="mailto:info@rootsinternational.edu" style="color:inherit">info@rootsinternational.edu</a></span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Roots International Pre-School &amp; Day Care. Crafted with love for little dreams everywhere.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky WhatsApp Chat Button -->
+    <a
+        href="https://wa.me/919529674325"
+        class="whatsapp-float"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Chat with Roots International on WhatsApp"
+        title="Chat on WhatsApp"
+    >
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M16.004 2.667C8.64 2.667 2.667 8.64 2.667 16c0 2.352.616 4.648 1.787 6.672L2.667 29.333l6.832-1.792A13.27 13.27 0 0 0 16.004 29.333c7.363 0 13.329-5.97 13.329-13.333S23.367 2.667 16.004 2.667zm0 24.39a11.01 11.01 0 0 1-5.616-1.539l-.403-.239-4.054 1.063 1.082-3.952-.262-.417A11.007 11.007 0 0 1 4.94 16c0-6.1 4.964-11.063 11.064-11.063 6.098 0 11.06 4.963 11.06 11.063 0 6.1-4.962 11.057-11.06 11.057zm6.068-8.287c-.332-.166-1.965-.97-2.27-1.08-.304-.111-.526-.166-.747.166-.222.332-.858 1.08-1.052 1.302-.194.222-.388.25-.72.083-.332-.166-1.402-.517-2.671-1.648-.987-.88-1.653-1.967-1.847-2.299-.194-.332-.021-.512.145-.677.15-.149.332-.388.498-.582.166-.194.222-.332.332-.554.111-.222.056-.416-.028-.582-.083-.166-.747-1.8-1.024-2.465-.27-.647-.544-.56-.747-.57-.193-.01-.415-.012-.637-.012s-.581.083-.886.416c-.304.332-1.163 1.136-1.163 2.77s1.191 3.213 1.357 3.435c.166.222 2.343 3.577 5.675 5.016.793.342 1.412.546 1.895.699.796.253 1.52.217 2.093.132.639-.095 1.965-.803 2.242-1.579.277-.776.277-1.441.194-1.579-.083-.138-.305-.222-.637-.388z"/>
+        </svg>
+    </a>
+
+    <script src="../script.js"></script>
+</body>
+</html>
