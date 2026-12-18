@@ -9,10 +9,12 @@
     <!-- Google Fonts: Fredoka (Playful Rounded Headings) & Inter (Clean, Legible Body & Nav) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://unpkg.com" crossorigin>
+    <link rel="preload" as="image" href="public/assets/assets1.webp" fetchpriority="high">
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="style.css">
-    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.min.css">
+    <script src="https://unpkg.com/@phosphor-icons/web" defer></script>
 </head>
 <body>
 
@@ -21,7 +23,7 @@
          ═══════════════════════════════════════════ -->
     <nav class="mobile-nav" id="mobileNav" role="dialog" aria-label="Mobile navigation">
         <div class="mobile-nav-header">
-            <img src="public/assets/logo.png" alt="Roots International" class="mobile-nav-logo">
+            <img src="public/assets/logo.webp" alt="Roots International" class="mobile-nav-logo" width="120" height="48" loading="lazy" decoding="async">
             <button class="mobile-close-btn" onclick="closeMobileNav()" aria-label="Close navigation">
                 <i class="ph-bold ph-x"></i>
             </button>
@@ -46,7 +48,7 @@
         <div class="container nav-inner">
 
             <a href="#home" class="logo" aria-label="Roots International — home">
-                <img src="public/assets/logo.png" alt="Roots International Preschool">
+                <img src="public/assets/logo.webp" alt="Roots International Preschool" width="140" height="56" decoding="async">
             </a>
 
             <nav class="nav-links" aria-label="Primary navigation">
@@ -71,6 +73,7 @@
         </div>
     </header>
 
+    <main id="main-content">
     <!-- ═══════════════════════════════════════════
          HERO — Playful, Storybook & Authentic Photography
          ═══════════════════════════════════════════ -->
@@ -154,7 +157,7 @@
 
                     <!-- Main real photograph -->
                     <div class="frame-photo-wrap">
-                        <img src="public/assets/assets1.jpg" alt="Child exploring wooden puzzle blocks with curiosity and joy" class="hero-main-photo">
+                        <img src="public/assets/assets1.webp" alt="Child exploring wooden puzzle blocks with curiosity and joy" class="hero-main-photo" width="500" height="440" fetchpriority="high" decoding="async">
                     </div>
 
                     <!-- Floating storybook badge 1 -->
@@ -279,7 +282,7 @@
             <div class="campus-highlight-card reveal">
                 <div class="campus-grid">
                     <div class="campus-image-wrap">
-                        <img src="public/assets/banner_image.jpg" alt="Colorful welcoming campus facade of Roots International Preschool & Day Care">
+                        <img src="public/assets/banner_image.webp" alt="Colorful welcoming campus facade of Roots International Preschool & Day Care" width="640" height="360" loading="lazy" decoding="async">
                         <span class="campus-badge">📍 Sunshine Campus</span>
                     </div>
                     <div class="campus-text">
@@ -316,7 +319,7 @@
                 <!-- Image composition with storybook sticker styling -->
                 <div class="about-images reveal">
                     <div class="about-frame-bg" aria-hidden="true"></div>
-                    <img src="public/assets/assets2.jpg" alt="Smiling preschooler interacting with Montessori activity materials" class="about-img-main">
+                    <img src="public/assets/assets2.webp" alt="Smiling preschooler interacting with Montessori activity materials" class="about-img-main" width="540" height="460" loading="lazy" decoding="async">
                     <!-- <div class="about-sub-wrap">
                         <img src="public/assets/assets4.webp" alt="Little girl learning math with colorful wooden abacus beads" class="about-img-sub">
                         <div class="about-photo-sticker">
@@ -628,7 +631,7 @@
                 <div class="staff-card halo-coral reveal">
                     <div class="staff-photo-container">
                         <div class="staff-halo-ring"></div>
-                        <img class="staff-photo" src="https://randomuser.me/api/portraits/women/65.jpg" alt="Portrait of Amelia Carter, Lead Montessori Guide">
+                        <img class="staff-photo" src="https://randomuser.me/api/portraits/women/65.jpg" alt="Portrait of Amelia Carter, Lead Montessori Guide" width="120" height="120" loading="lazy" decoding="async">
                         <span class="staff-pin-emoji">⭐</span>
                     </div>
                     <h3 class="staff-name">Amelia Carter</h3>
@@ -645,7 +648,7 @@
                 <div class="staff-card halo-yellow reveal">
                     <div class="staff-photo-container">
                         <div class="staff-halo-ring"></div>
-                        <img class="staff-photo" src="https://randomuser.me/api/portraits/men/52.jpg" alt="Portrait of Daniel Ortiz, Music &amp; Movement Coach">
+                        <img class="staff-photo" src="https://randomuser.me/api/portraits/men/52.jpg" alt="Portrait of Daniel Ortiz, Music &amp; Movement Coach" width="120" height="120" loading="lazy" decoding="async">
                         <span class="staff-pin-emoji">🎵</span>
                     </div>
                     <h3 class="staff-name">Daniel Ortiz</h3>
@@ -662,7 +665,7 @@
                 <div class="staff-card halo-sage reveal">
                     <div class="staff-photo-container">
                         <div class="staff-halo-ring"></div>
-                        <img class="staff-photo" src="https://randomuser.me/api/portraits/women/21.jpg" alt="Portrait of Priya Nair, Early Literacy Specialist">
+                        <img class="staff-photo" src="https://randomuser.me/api/portraits/women/21.jpg" alt="Portrait of Priya Nair, Early Literacy Specialist" width="120" height="120" loading="lazy" decoding="async">
                         <span class="staff-pin-emoji">📚</span>
                     </div>
                     <h3 class="staff-name">Priya Nair</h3>
@@ -679,7 +682,7 @@
                 <div class="staff-card halo-blue reveal">
                     <div class="staff-photo-container">
                         <div class="staff-halo-ring"></div>
-                        <img class="staff-photo" src="https://randomuser.me/api/portraits/men/45.jpg" alt="Portrait of Marcus Webb, Sports &amp; Wellness Lead">
+                        <img class="staff-photo" src="https://randomuser.me/api/portraits/men/45.jpg" alt="Portrait of Marcus Webb, Sports &amp; Wellness Lead" width="120" height="120" loading="lazy" decoding="async">
                         <span class="staff-pin-emoji">⚽</span>
                     </div>
                     <h3 class="staff-name">Marcus Webb</h3>
@@ -1014,7 +1017,7 @@
                         "Roots International feels like a second home for my daughter. The teachers genuinely care, and I've watched her confidence bloom in just one term."
                     </p>
                     <div class="testimonial-author">
-                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah Jenkins">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah Jenkins" width="52" height="52" loading="lazy" decoding="async">
                         <div>
                             <h4>Sarah Jenkins</h4>
                             <span>Parent of Liam, Age 4</span>
@@ -1032,7 +1035,7 @@
                         "The nature-inspired classrooms and hands-on activities are unlike anything we've seen. Our son actually asks to go to school on weekends!"
                     </p>
                     <div class="testimonial-author">
-                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="David Kim">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="David Kim" width="52" height="52" loading="lazy" decoding="async">
                         <div>
                             <h4>David Kim</h4>
                             <span>Parent of Noah, Age 5</span>
@@ -1050,7 +1053,7 @@
                         "From the warm enrollment process to the daily updates, everything about Roots feels thoughtful. Truly a nurturing community for young learners."
                     </p>
                     <div class="testimonial-author">
-                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Emily Rossi">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Emily Rossi" width="52" height="52" loading="lazy" decoding="async">
                         <div>
                             <h4>Emily Rossi</h4>
                             <span>Parent of Mia, Age 3</span>
@@ -1154,6 +1157,7 @@
             </div>
         </div>
     </section>
+    </main>
 
     <!-- ═══════════════════════════════════════════
          FOOTER — Forest Teal with Warm Cream Typography & Playful Doodles
@@ -1182,7 +1186,7 @@
                 <!-- Brand -->
                 <div class="footer-brand footer-col">
                     <div class="footer-logo-wrap">
-                        <img src="public/assets/logo.png" alt="Roots International Preschool" height="56">
+                        <img src="public/assets/logo.webp" alt="Roots International Preschool" width="140" height="56" loading="lazy" decoding="async">
                     </div>
                     <p>Nurturing curious little minds with patient love, joyful play, and nature-inspired Montessori adventures that last a lifetime.</p>
                     <div class="footer-socials">
@@ -1261,7 +1265,7 @@
     <!-- ═══════════════════════════════════════════
          SCRIPTS
          ═══════════════════════════════════════════ -->
-    <script src="script.js"></script>
+    <script src="script.min.js" defer></script>
 
 </body>
 </html>
